@@ -4777,6 +4777,12 @@ html[data-theme="light"] .netflix-browse img { filter: none; }
   border: 1px solid rgba(135, 88, 255, 0.4);
 }
 
+.post-checklist.con .check-box {
+  color: #ff8f8f;
+  background: rgba(255, 107, 107, 0.12);
+  border-color: rgba(255, 107, 107, 0.4);
+}
+
 .post-table-wrap {
   margin: 0 0 26px;
   overflow-x: auto;

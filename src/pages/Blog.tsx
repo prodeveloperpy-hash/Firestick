@@ -10,7 +10,13 @@ function PostCard({ post }: { post: Post }) {
     <article className="post-card">
       <Link href={`/blog/${post.slug}`} className="post-card-link">
         <div className="post-cover">
-          <img src={post.image} alt={post.imageAlt} loading="lazy" />
+          <img
+            src={post.image}
+            alt={post.imageAlt}
+            loading="lazy"
+            // Taller images keep their top edge (logo and headline) when cropped to the card.
+            style={post.imageRatio ? { objectPosition: "center top" } : undefined}
+          />
         </div>
         <div className="post-meta">
           <span className="post-tag">{post.category}</span>
@@ -133,11 +139,11 @@ function Block({ block }: { block: PostBlock }) {
       );
     case "checklist":
       return (
-        <ul className="post-checklist">
+        <ul className={`post-checklist${block.tone ? ` ${block.tone}` : ""}`}>
           {block.items.map((item) => (
             <li key={item}>
               <span className="check-box" aria-hidden="true">
-                <Icon name="check" size={13} />
+                <Icon name={block.tone === "con" ? "close" : "check"} size={13} />
               </span>
               <span>
                 <Rich text={item} />
@@ -185,10 +191,12 @@ function Block({ block }: { block: PostBlock }) {
                   {row.map((cell, c) =>
                     c === 0 ? (
                       <th key={c} scope="row">
-                        {cell}
+                        <Rich text={cell} />
                       </th>
                     ) : (
-                      <td key={c}>{cell}</td>
+                      <td key={c}>
+                        <Rich text={cell} />
+                      </td>
                     ),
                   )}
                 </tr>
@@ -260,6 +268,9 @@ function usePostSchema(post: Post | undefined) {
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
+        url,
+        image: [image],
+        inLanguage: "en-GB",
         mainEntity: post.faqs.map(([name, text]) => ({
           "@type": "Question",
           name,
@@ -272,7 +283,7 @@ function usePostSchema(post: Post | undefined) {
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
           { "@type": "ListItem", position: 2, name: "Blog", item: SITE + "/blog" },
-          { "@type": "ListItem", position: 3, name: post.title, item: url, image },
+          { "@type": "ListItem", position: 3, name: post.breadcrumbName ?? post.title, item: url, image },
         ],
       },
     ];
@@ -300,7 +311,7 @@ export function BlogPostPage({ slug }: { slug: string }) {
   const related = posts.filter((p) => p.slug !== post.slug).slice(0, 2);
 
   return (
-    <main>
+    <main lang="en-GB" dir="ltr">
       <PageHero
         eyebrow={
           <Link href="/blog" className="back-link">
@@ -320,7 +331,7 @@ export function BlogPostPage({ slug }: { slug: string }) {
       <section className="section article-section">
         <div className="container">
           <article className="prose">
-            <figure className="article-cover">
+            <figure className="article-cover" style={{ aspectRatio: post.imageRatio }}>
               <img src={post.image} alt={post.imageAlt} />
             </figure>
             {post.body.map((block, i) => (

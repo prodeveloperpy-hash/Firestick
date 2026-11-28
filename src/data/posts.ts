@@ -1,3 +1,4 @@
+import { fireStickVsAndroidBoxPost } from "./post-fire-stick-vs-android-box";
 import { freeTrialPost } from "./post-iptv-free-trial";
 
 export type PostBlock =
@@ -6,7 +7,7 @@ export type PostBlock =
   | { type: "ul"; items: string[] }
   | { type: "h3"; text: string }
   | { type: "ol"; items: string[] }
-  | { type: "checklist"; items: string[] }
+  | { type: "checklist"; items: string[]; tone?: "con" }
   | { type: "callout"; variant: "answer" | "tip" | "warn" | "good"; title: string; text?: string; items?: string[] }
   | { type: "table"; head: string[]; rows: string[][] }
   | { type: "faq"; items: [string, string][] }
@@ -21,6 +22,10 @@ export type Post = {
   readTime: string;
   image: string;
   imageAlt: string;
+  /** CSS aspect-ratio for the article cover, when the image is not the default 2 / 1. */
+  imageRatio?: string;
+  /** Shorter label for the BreadcrumbList schema; falls back to the title. */
+  breadcrumbName?: string;
   body: PostBlock[];
   /** Optional SEO overrides and structured-data inputs. */
   seoTitle?: string;
@@ -41,6 +46,7 @@ export const blogCategories = [
 ];
 
 export const posts: Post[] = [
+  fireStickVsAndroidBoxPost,
   freeTrialPost,
 ];
 
