@@ -6,10 +6,9 @@ export const skyGuide: Post = {
   imageAlt: "How to cancel Sky TV and switch to IPTV in the UK",
   title: "How to Cancel Sky TV and Switch to IPTV in the UK",
   seoTitle: "How to Cancel Sky TV and Switch to IPTV in the UK (2026)",
-  og: {
-    title: "Cancelling Sky TV in 2026? Here's the Full Switch-to-IPTV Guide",
-    description: "Step-by-step: check your contract, give notice, return equipment, and set up IPTV the same day. Everything UK Sky customers need to make the switch."
-  },
+  ogTitle: "Cancelling Sky TV in 2026? Here's the Full Switch-to-IPTV Guide",
+  ogDescription: "Step-by-step: check your contract, give notice, return equipment, and set up IPTV the same day. Everything UK Sky customers need to make the switch.",
+  imageRatio: "16 / 9",
   excerpt: "Ready to cancel Sky TV? Our step-by-step guide covers notice periods, early exit fees, equipment returns and how to switch to IPTV.",
   category: "Guide",
   date: "2026-12-01",
@@ -17,7 +16,9 @@ export const skyGuide: Post = {
   author: "TVPackages.uk Editorial Team",
   body: [
     {
-      type: "answer",
+      type: "callout",
+      variant: "answer",
+      title: "Quick Answer",
       text: "To cancel Sky TV in the UK, you must contact Sky directly (by phone or online chat) and give 31 days' notice, but only once your minimum contract term has ended. If you are still in contract, early exit fees apply. IPTV can be set up the same day your Sky subscription ends, or before."
     },
     {
@@ -117,8 +118,10 @@ export const skyGuide: Post = {
       ]
     },
     {
-      type: "note",
-      text: "Important: Sky’s latest terms and conditions state you cannot cancel while in a minimum term deal unless Sky agree. Do not assume you can simply stop paying, as this will affect your credit file."
+      type: "callout",
+      variant: "warn",
+      title: "Important",
+      text: "Sky’s latest terms and conditions state you cannot cancel while in a minimum term deal unless Sky agree. Do not assume you can simply stop paying, as this will affect your credit file."
     },
     {
       type: "h2",
@@ -171,8 +174,10 @@ export const skyGuide: Post = {
       text: "Write to: Sky Customer Services, PO Box 43, Livingston, EH54 7DD. Include your full name, account number, address and the date from which you wish your 31-day notice to begin. Keep proof of postage."
     },
     {
-      type: "note",
-      text: "Note: One Touch Switching only applies to broadband and Talk, not a Sky TV subscription. You cannot use a new provider to trigger automatic cancellation of your Sky TV; you must contact Sky directly."
+      type: "callout",
+      variant: "tip",
+      title: "Note",
+      text: "One Touch Switching only applies to broadband and Talk, not a Sky TV subscription. You cannot use a new provider to trigger automatic cancellation of your Sky TV; you must contact Sky directly."
     },
     {
       type: "h3",
@@ -259,7 +264,7 @@ export const skyGuide: Post = {
     },
     {
       type: "p",
-      text: "IPTV (Internet Protocol Television) delivers TV over your broadband connection rather than via satellite. IPTV technology is legal, but a service must hold the right broadcast licences for the channels it carries. Premium sports such as Sky Sports and TNT Sports are only legal through authorised providers, for example [NOW](https://www.nowtv.com) for Sky channels. You also still need a [TV Licence](https://www.tvlicensing.co.uk) to watch or record live TV."
+      text: "IPTV (Internet Protocol Television) delivers TV over your broadband connection rather than via satellite. IPTV technology is legal, but a service must hold the right broadcast licences for the channels it carries. Premium sports such as Sky Sports and TNT Sports are only legal through authorised providers, for example [NOW](https://www.nowtv.com) for Sky channels. You also still need a [TV Licence](https://www.tvlicensing.co.uk) to watch or record live TV. New to IPTV? Read [What Is IPTV and How Does It Work?](/blog/guide)"
     },
     {
       type: "h3",
@@ -306,6 +311,10 @@ export const skyGuide: Post = {
       ]
     },
     {
+      type: "p",
+      text: "Thinking about alternatives? See our full comparison: [Sky TV Alternatives UK](/blog/comparison)"
+    },
+    {
       type: "h3",
       text: "Which device do you need for IPTV?"
     },
@@ -324,8 +333,10 @@ export const skyGuide: Post = {
       ]
     },
     {
-      type: "note",
-      text: "Need help choosing? Read: [Fire TV Stick vs Android TV Box vs Smart TV](/blog/fire-tv-stick-vs-android-box-vs-smart-tv)"
+      type: "callout",
+      variant: "tip",
+      title: "Need help choosing?",
+      text: "Read: [Fire Stick vs Android Box for IPTV UK](/blog/fire-stick-vs-android-box-iptv-uk)"
     },
     {
       type: "h3",
@@ -383,9 +394,16 @@ export const skyGuide: Post = {
       ]
     },
     {
+      type: "p",
+      text: "Know what to test: [How to Evaluate an IPTV Free Trial on Fire Stick](/blog/how-to-get-an-iptv-free-trial-firestick-uk)"
+    },
+    {
       type: "cta",
-      title: "Need help with your switch?",
-      text: "Tell us which devices you use and we will guide you through setup."
+      text: "Need help with your switch? Tell us which devices you use and we will guide you through setup.",
+      buttons: [
+        { label: "Contact the Team", href: "/contact" },
+        { label: "Know About Our Packages", href: "/packages", secondary: true }
+      ]
     },
     {
       type: "h2",
@@ -498,8 +516,10 @@ export const skyGuide: Post = {
       ]
     },
     {
-      type: "note",
-      text: "More on sports: [Live Sports on IPTV UK](/services/sports)"
+      type: "callout",
+      variant: "tip",
+      title: "More on sports",
+      text: "[Live Sports on IPTV UK](/services/sports)"
     },
     {
       type: "h2",
@@ -512,8 +532,11 @@ export const skyGuide: Post = {
     },
     {
       type: "cta",
-      title: "Take the next step",
-      text: "Get personalised advice or compare our plans."
+      text: "Take the next step. Get personalised advice or compare our plans.",
+      buttons: [
+        { label: "Contact the Team", href: "/contact" },
+        { label: "Know About Our Packages", href: "/packages", secondary: true }
+      ]
     }
   ],
   schema: {

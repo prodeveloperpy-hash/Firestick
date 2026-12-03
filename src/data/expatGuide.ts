@@ -57,11 +57,10 @@ export const expatGuide: Post = {
   imageAlt: "UK expat watching British TV abroad with IPTV on a laptop screen",
   title,
   seoTitle: "IPTV for UK Expats Abroad: How to Watch British TV Anywhere (2026)",
-  og: {
-    title: "Missing British TV Abroad? Here's How UK Expats Can Watch It",
-    description:
-      "Step-by-step guide for UK expats who want British TV in Spain, France, the UAE or anywhere else: your options, devices, speeds and setup.",
-  },
+  ogTitle: "Missing British TV Abroad? Here's How UK Expats Can Watch It",
+  ogDescription:
+    "Step-by-step guide for UK expats who want British TV in Spain, France, the UAE or anywhere else: your options, devices, speeds and setup.",
+  imageRatio: "16 / 9",
   excerpt: description,
   category: "Guide",
   date: "2026-12-01",
@@ -69,7 +68,9 @@ export const expatGuide: Post = {
   author: "TVPackages.uk Editorial Team",
   body: [
     {
-      type: "answer",
+      type: "callout",
+      variant: "answer",
+      title: "Quick Answer",
       text: "UK expats can watch British TV abroad through services licensed for the country they live in. These include international editions of British services, local TV providers that carry UK channels, and IPTV from a provider that holds the rights for those channels where you are. IPTV runs over your internet connection, so no satellite dish is needed.",
     },
     { type: "toc" },
@@ -113,7 +114,7 @@ export const expatGuide: Post = {
       type: "p",
       text: "Your provider delivers the channels to a player app on your device. The provider still needs permission to distribute each channel in your country. A stream that avoids the broadcaster's own app is not automatically authorised.",
     },
-    { type: "note", text: "Need the basics first? Read: [How IPTV Works](/how-it-works)" },
+    { type: "callout", variant: "tip", title: "Read next", text: "Need the basics first? Read: [What Is IPTV and How Does It Work?](/blog/guide)" },
     { type: "h2", text: "What UK Channels Can Expats Watch on IPTV?", id: "channels" },
     {
       type: "p",
@@ -133,7 +134,9 @@ export const expatGuide: Post = {
       ],
     },
     {
-      type: "note",
+      type: "callout",
+      variant: "tip",
+      title: "Read next",
       text: "Watching sport is a priority? See: [How to Watch Sports on IPTV in the UK](/services/sports)",
     },
     { type: "h2", text: "IPTV vs VPNs for Long-Term Expats", id: "iptv-vs-vpn" },
@@ -165,7 +168,7 @@ export const expatGuide: Post = {
     },
     {
       type: "p",
-      text: "Full setup guide: [How to Set Up IPTV on an Amazon Fire TV Stick](/blog/how-to-set-up-iptv-on-fire-tv-stick)",
+      text: "Full setup guide: [How to Get an IPTV Free Trial on Fire Stick](/blog/how-to-get-an-iptv-free-trial-firestick-uk)",
     },
     {
       type: "image",
@@ -184,7 +187,7 @@ export const expatGuide: Post = {
     },
     {
       type: "p",
-      text: "Compare your options: [Fire TV Stick vs Android TV Box vs Smart TV](/blog/fire-tv-stick-vs-android-box-vs-smart-tv)",
+      text: "Compare your options: [Fire Stick vs Android Box: Read the full comparison](/blog/fire-stick-vs-android-box-iptv-uk)",
     },
     { type: "h3", text: "Mobile phones and tablets" },
     {
@@ -260,12 +263,15 @@ export const expatGuide: Post = {
     { type: "h3", text: "Step 5: Test before committing long term" },
     {
       type: "p",
-      text: "Before paying for a long subscription, test the service on a busy evening. Check that live streams are stable, the TV guide is filled in and on-demand content plays without buffering.",
+      text: "Before paying for a long subscription, test the service on a busy evening. Check that live streams are stable, the TV guide is filled in and on-demand content plays without buffering. Detailed testing checklist: [How to Evaluate an IPTV Free Trial](/blog/how-to-get-an-iptv-free-trial-firestick-uk)",
     },
     {
       type: "cta",
-      title: "Not sure which setup suits you?",
-      text: "Tell us where you live and which devices you use.",
+      text: "Not sure which setup suits you? Tell us where you live and which devices you use.",
+      buttons: [
+        { label: "Contact the Team", href: "/contact" },
+        { label: "Know About Our Packages", href: "/packages", secondary: true }
+      ]
     },
     { type: "h2", text: "Common Questions UK Expats Ask About IPTV", id: "common-questions" },
     { type: "h3", text: "Do I need a UK TV Licence to use IPTV abroad?" },
@@ -316,8 +322,11 @@ export const expatGuide: Post = {
     },
     {
       type: "cta",
-      title: "Take the next step",
-      text: "Get personalised advice or compare our plans.",
+      text: "Take the next step. Get personalised advice or compare our plans.",
+      buttons: [
+        { label: "Contact the Team", href: "/contact" },
+        { label: "Know About Our Packages", href: "/packages", secondary: true }
+      ]
     },
     { type: "h2", text: "Frequently Asked Questions: IPTV for UK Expats", id: "faqs" },
     { type: "faq", items: faqs },
