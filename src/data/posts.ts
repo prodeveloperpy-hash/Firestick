@@ -1,9 +1,21 @@
+import { expatGuide } from "./expatGuide";
+import { skyGuide } from "./skyGuide";
 import firestickRemote from "../assets/firestick-remote.jpg";
 import heroDevices from "../assets/hero-devices.jpg";
 import deviceLineup from "../assets/device-lineup.jpg";
 
 export type PostBlock =
-  | { type: "h2"; text: string }
+  | { type: "h2"; text: string; id?: string }
+  | { type: "answer"; text: string }
+  | { type: "toc" }
+  | { type: "image"; src: string; alt: string }
+  | { type: "cards"; items: { title: string; text: string }[] }
+  | { type: "checklist"; items: string[] }
+  | { type: "faq"; items: string[][] }
+  | { type: "cta"; title: string; text: string }
+  | { type: "h3"; text: string }
+  | { type: "note"; text: string }
+  | { type: "table"; head: string[]; rows: string[][] }
   | { type: "p"; text: string }
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] };
@@ -11,16 +23,22 @@ export type PostBlock =
 export type Post = {
   slug: string;
   title: string;
+  seoTitle?: string; // browser tab and search result title
+  og?: { title: string; description: string };
   excerpt: string;
   category: string;
   date: string; // ISO date
   readTime: string;
+  author?: string;
   image: string;
   imageAlt: string;
   body: PostBlock[];
+  schema?: object; // JSON-LD added to <head> on the article page
 };
 
 export const posts: Post[] = [
+  expatGuide,
+  skyGuide,
   {
     slug: "how-to-set-up-iptv-on-fire-tv-stick",
     image: firestickRemote,
