@@ -40,7 +40,7 @@ const homeGraph = {
       image: SITE + "/iptv-logo.jpeg",
       description: "UK-based IPTV setup support and subscription guidance. Live TV, sports, movies, Netflix, Disney+, Amazon Prime Video and 4K streaming on any device, set up via WhatsApp. No contract.",
       slogan: "UK IPTV Packages, Set Up Via WhatsApp",
-      telephone: "+447395667292",
+      telephone: "+447308701120",
       email: "hello@tvpackages.uk",
       priceRange: "££",
       currenciesAccepted: "GBP",
@@ -49,7 +49,7 @@ const homeGraph = {
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer support",
-        telephone: "+447395667292",
+        telephone: "+447308701120",
         email: "hello@tvpackages.uk",
         availableLanguage: "English",
         areaServed: "GB",
