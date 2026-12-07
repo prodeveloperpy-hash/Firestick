@@ -255,7 +255,9 @@ function Block({ block, body }: { block: PostBlock; body: PostBlock[] }) {
     case "cta":
       return (
         <div className="post-cta">
-          <p>{block.text}</p>
+          <p>
+            <Rich text={block.text} />
+          </p>
           <div className="post-cta-buttons">
             {block.buttons.map((b) => (
               <Link key={b.label} href={b.href} className={`post-cta-btn${b.secondary ? " secondary" : ""}`}>
