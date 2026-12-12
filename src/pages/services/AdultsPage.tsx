@@ -5,7 +5,7 @@ import { ServiceFullPage } from "./ServiceFullPage";
 const groups = [
   {
     title: "What’s Included in the 18+ Section",
-    intro: "The adults section covers four content areas — 18+ channels, adult movies, late-night programming and on-device access — all included within your existing TV Packages IPTV subscription. There is nothing extra to subscribe to and nothing extra to download. Our UK-based team enables the section during your WhatsApp setup, locks it behind a PIN of your choice, and keeps it completely separate from the main channel list. Whether you watch on a Fire TV Stick, Smart TV or Android box, the 18+ section is ready on your device from day one.",
+    intro: "The adults section covers four content areas (18+ channels, adult movies, late-night programming and on-device access), all included within your existing TV Packages IPTV subscription. There is nothing extra to subscribe to and nothing extra to download. Our UK-based team enables the section during your WhatsApp setup, locks it behind a PIN of your choice, and keeps it completely separate from the main channel list. Whether you watch on a Fire TV Stick, Smart TV or Android box, the 18+ section is ready on your device from day one.",
     items: adultService.showcase as [string, string, string, string?][],
   },
 ];
@@ -13,7 +13,7 @@ const groups = [
 const adultsFaqs: [string, string][] = [
   [
     "Is the 18+ adult section included in my TV Packages subscription?",
-    "Yes. The 18+ adults section is included in supported TV Packages IPTV packages. It is enabled by our team during your WhatsApp-guided setup and is available to verified adult subscribers only.",
+    "Yes. The 18+ adults section is included in supported TV Packages IPTV packages. It is enabled by our team while we set you up on WhatsApp and is available to verified adult subscribers only.",
   ],
   [
     "Is the adult section PIN-protected?",
@@ -43,13 +43,13 @@ export function AdultsPage() {
       groups={groups}
       meta={{
         title: "18+ Adult Channels on IPTV UK | PIN-Protected, No Extra Hardware",
-        description: "TV Packages includes a separate 18+ adults section in your IPTV package. PIN-protected, late-night channels and adult movies — installed on your Firestick or Smart TV via WhatsApp. UK subscribers only.",
+        description: "TV Packages includes a separate 18+ adults section in your IPTV package. PIN-protected, late-night channels and adult movies, installed on your Firestick or Smart TV via WhatsApp. UK subscribers only.",
         og: {
           title: "18+ Adult Channels Included in Your UK IPTV Package | TVPackages.uk",
-          description: "A separate, PIN-protected 18+ section available on supported IPTV packages. Installed directly on your device — no additional hardware required. Available to verified adult subscribers in the UK.",
+          description: "A separate, PIN-protected 18+ section available on supported IPTV packages. Installed directly on your device, with no additional hardware required. Available to verified adult subscribers in the UK.",
         },
       }}
-      faqs={{ heading: "Frequently Asked Questions — 18+ Adult Content on IPTV", id: "adults-faq", items: adultsFaqs }}
+      faqs={{ heading: "Frequently Asked Questions: 18+ Adult Content on IPTV", id: "adults-faq", items: adultsFaqs }}
     />
   );
 }

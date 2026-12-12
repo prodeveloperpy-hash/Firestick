@@ -107,8 +107,8 @@ export function ServiceFullPage({ service, href, kicker, logo, channels, groups,
               <p className="channel-group-subtitle"><strong>{t(after.subtitle)}</strong></p>
               <ul className="service-after-list">
                 {after.points.map((point) => {
-                  const [lead, ...rest] = point.split(" — ");
-                  return <li key={point}><Icon name="check" size={16} /><span><strong>{t(lead)}</strong>{rest.length > 0 && <> — {t(rest.join(" — "))}</>}</span></li>;
+                  const [lead, ...rest] = point.split(": ");
+                  return <li key={point}><Icon name="check" size={16} /><span><strong>{t(lead)}</strong>{rest.length > 0 && <>: {t(rest.join(": "))}</>}</span></li>;
                 })}
               </ul>
               {after.outro && <p className="service-after-outro">{linkify(t(after.outro), links)}</p>}

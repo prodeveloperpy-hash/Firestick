@@ -42,7 +42,7 @@ export function PackagesPage() {
       <PageHero
         eyebrow={t("A LITTLE HELP GOES A LONG WAY")}
         title={t("IPTV Setup UK: Choose Your Package & Get Started Today")}
-        lead={t("A full Sky TV package with sports can cost £80–£120 per month. TV Packages plans start from £15 for 1 month, £25 for 3 months, £35 for 6 months and £60 for 1 year, with no long-term contract and WhatsApp setup so your chosen device is ready to stream on the same day.")}
+        lead={t("A full Sky TV package with sports can cost £80 to £120 per month. TV Packages plans start from £15 for 1 month, £25 for 3 months, £35 for 6 months and £60 for 1 year, with no long-term contract and WhatsApp setup so your chosen device is ready to stream on the same day.")}
       />
       <RetainedSection kind="plans" />
       <IptvFaqSection faqs={PACKAGES_FAQS} heading="Frequently Asked Questions: Pricing & Setup" id="packages-faq" />

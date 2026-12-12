@@ -61,19 +61,19 @@ const netflixFaqs: [string, string][] = [
   ],
   [
     "Do I need my own Netflix account?",
-    "Yes — Netflix is an independent streaming service and requires its own account. Our team can guide you through creating or linking your existing Netflix account via WhatsApp during your setup.",
+    "Yes. Netflix is an independent streaming service and requires its own account. Our team can guide you through creating or linking your existing Netflix account via WhatsApp during your setup.",
   ],
   [
     "Which Netflix content can I watch through my IPTV package?",
-    "You get access to the full Netflix UK catalogue — including Bollywood and Hindi films, Punjabi and Telugu cinema, Hollywood blockbusters, British series, Korean dramas, Nollywood, Lollywood, plus comedy, romance, family and children’s content.",
+    "You get access to the full Netflix UK catalogue, including Bollywood and Hindi films, Punjabi and Telugu cinema, Hollywood blockbusters, British series, Korean dramas, Nollywood, Lollywood, plus comedy, romance, family and children’s content.",
   ],
   [
     "Can I watch Netflix on a Firestick through TVPackages.uk?",
-    "Yes. We install Netflix directly onto your Amazon Fire TV Stick or Smart TV as part of your IPTV setup. No separate downloads or configurations needed — it’s ready when your device is.",
+    "Yes. We install Netflix directly onto your Amazon Fire TV Stick or Smart TV as part of your IPTV setup. No separate downloads or configurations needed. It’s ready when your device is.",
   ],
   [
     "What is the cheapest way to get Netflix with IPTV in the UK?",
-    "TVPackages.uk IPTV subscriptions start from £20 per month. Netflix, Disney+ and Amazon Prime Video are all included in the same package, alongside thousands of live world TV channels — making it one of the most cost-effective ways to access multiple streaming services in the UK.",
+    "TVPackages.uk IPTV subscriptions start from £20 per month. Netflix, Disney+ and Amazon Prime Video are all included in the same package, alongside thousands of live world TV channels, which makes it one of the most cost-effective ways to access multiple streaming services in the UK.",
   ],
 ];
 
@@ -82,7 +82,7 @@ export function NetflixPage() {
   useNetflixSchema(netflixFaqs);
   usePageMeta(
     "Watch Netflix on Your TV | Netflix Included in UK IPTV Package",
-    "Netflix is included in your TVPackages.uk IPTV subscription. We install it directly on your Fire TV Stick or Smart TV — Bollywood, Hollywood, Korean cinema and more, all set up via WhatsApp.",
+    "Netflix is included in your TVPackages.uk IPTV subscription. We install it directly on your Fire TV Stick or Smart TV, with Bollywood, Hollywood, Korean cinema and more all set up via WhatsApp.",
     {
       title: "Netflix Included in Your UK IPTV Package | TVPackages.uk",
       description: "No separate app download. No technical setup. We install Netflix directly on your Firestick or Smart TV and configure everything via WhatsApp.",

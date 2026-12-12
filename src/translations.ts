@@ -244,10 +244,10 @@ const entries: Record<string, [string, string, string, string]> = {
   "Watch your way": ["Mira a tu manera", "Regardez à votre façon", "Schauen Sie auf Ihre Art", "شاهد بطريقتك"],
   "Entertainment on ": ["Entretenimiento en ", "Du divertissement sur ", "Unterhaltung auf ", "ترفيه على "],
   "Every Screen": ["cada pantalla", "chaque écran", "jedem Bildschirm", "كل شاشة"],
-  "Enjoy your entertainment across compatible devices—at home, on the move, and wherever you feel most comfortable.": [
+  "Enjoy your entertainment across compatible devices, at home, on the move, and wherever you feel most comfortable.": [
     "Disfruta de tu entretenimiento en dispositivos compatibles: en casa, en movimiento y donde te sientas más cómodo.",
     "Profitez de votre divertissement sur les appareils compatibles : à la maison, en déplacement et partout où vous êtes à l'aise.",
-    "Genießen Sie Ihre Unterhaltung auf kompatiblen Geräten – zu Hause, unterwegs und wo immer Sie sich wohlfühlen.",
+    "Genießen Sie Ihre Unterhaltung auf kompatiblen Geräten, zu Hause, unterwegs und wo immer Sie sich wohlfühlen.",
     "استمتع بترفيهك على الأجهزة المتوافقة، في المنزل أو أثناء التنقل أو أينما شعرت بالراحة.",
   ],
   "Amazon Fire TV Stick": ["Amazon Fire TV Stick", "Amazon Fire TV Stick", "Amazon Fire TV Stick", "Amazon Fire TV Stick"],
@@ -269,7 +269,7 @@ const entries: Record<string, [string, string, string, string]> = {
   "The Tv Packages difference": ["La diferencia de Tv Packages", "La différence Tv Packages", "Der Tv-Packages-Unterschied", "ما يميز Tv Packages"],
   "Entertainment made ": ["Entretenimiento hecho ", "Un divertissement rendu ", "Unterhaltung leicht gemacht: ", "ترفيه "],
   "simple.": ["simple.", "simple.", "einfach.", "بسيط."],
-  "Premium viewing should feel effortless. From your first message to getting set up, we keep everything clear and personal.": [
+  "Watching good TV should be easy. From your first message to getting set up, we keep everything clear and personal.": [
     "Ver contenido premium debe ser fácil. Desde tu primer mensaje hasta la configuración, todo es claro y personal.",
     "Le visionnage premium doit être sans effort. De votre premier message à l'installation, tout reste clair et personnel.",
     "Premium-Erlebnis sollte mühelos sein. Von der ersten Nachricht bis zur Einrichtung halten wir alles klar und persönlich.",
@@ -278,7 +278,7 @@ const entries: Record<string, [string, string, string, string]> = {
   "Home entertainment, upgraded.": ["Entretenimiento en casa, mejorado.", "Le divertissement à domicile, amélioré.", "Heimunterhaltung, aufgewertet.", "ترفيه منزلي بمستوى أعلى."],
   "Movies, sports and live TV for the whole family.": ["Películas, deportes y TV en vivo para toda la familia.", "Films, sport et télé en direct pour toute la famille.", "Filme, Sport und Live-TV für die ganze Familie.", "أفلام ورياضة وتلفزيون مباشر لكل العائلة."],
   "Wide Entertainment Selection": ["Amplia selección de entretenimiento", "Large choix de divertissements", "Große Unterhaltungsauswahl", "مجموعة ترفيه واسعة"],
-  "A world of live and on-demand entertainment, thoughtfully brought together.": [
+  "A world of live and on-demand entertainment, all in one place.": [
     "Un mundo de entretenimiento en vivo y bajo demanda, cuidadosamente reunido.",
     "Un monde de divertissement en direct et à la demande, soigneusement réuni.",
     "Eine Welt aus Live- und On-Demand-Unterhaltung, sorgfältig zusammengestellt.",

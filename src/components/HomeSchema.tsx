@@ -125,10 +125,10 @@ const SERVICES_URL = SITE + "/services";
 /** Services listed on /services, matching the cards shown on the page (slug → real route). */
 const SERVICE_LIST: { name: string; path: string; description: string }[] = [
   { name: "Live TV Channels", path: "/services/live-tv", description: "10,000+ live UK and international TV channels via IPTV, including BBC, ITV, Channel 4, Channel 5 and Sky channels, streamed in HD and 4K on Firestick, Smart TV and Android devices." },
-  { name: "Premium Sports", path: "/services/sports", description: "All major UK sports channels via IPTV, including Sky Sports, TNT Sports 1–4, Premier League, Champions League, Formula 1, cricket, boxing and rugby, with no Sky contract or satellite dish." },
+  { name: "Premium Sports", path: "/services/sports", description: "All major UK sports channels via IPTV, including Sky Sports, TNT Sports 1 to 4, Premier League, Champions League, Formula 1, cricket, boxing and rugby, with no Sky contract or satellite dish." },
   { name: "Movies & TV Series", path: "/services/movies", description: "Thousands of on-demand movies and TV series in HD and 4K, covering Hollywood, Bollywood, world cinema and 12 genre categories." },
   { name: "Entertainment Apps", path: "/services/apps", description: "Netflix, Disney+, Amazon Prime Video, HBO and more through a single IPTV subscription, on Firestick, Smart TV, phone or tablet." },
-  { name: "Netflix", path: "/netflix", description: "Netflix is included in your IPTV package. We install it on your Fire TV Stick or Smart TV through WhatsApp-guided setup." },
+  { name: "Netflix", path: "/netflix", description: "Netflix is included in your IPTV package. We install it on your Fire TV Stick or Smart TV and guide you through setup on WhatsApp." },
   { name: "18+ Adult Channels", path: "/adults", description: "A separate, PIN-protected 18+ section within your IPTV subscription, enabled only for verified adult subscribers during WhatsApp setup." },
 ];
 
@@ -348,7 +348,7 @@ type ServiceSchemaConfig = { path: string; name: string; serviceType: string; de
 
 const liveTvSchemaConfig: ServiceSchemaConfig = {
   path: "/services/live-tv",
-  name: "Live TV Channels UK — IPTV Service",
+  name: "Live TV Channels UK: IPTV Service",
   serviceType: "IPTV Live Television Streaming",
   description: "TV Packages provides 10,000+ live UK and international TV channels via IPTV, including BBC, ITV, Sky Sports, TNT Sports and Asian channels, streamed in HD and 4K on Firestick, Smart TV and Android devices.",
   crumb: "Live TV Channels UK",
@@ -356,15 +356,15 @@ const liveTvSchemaConfig: ServiceSchemaConfig = {
 
 const sportsSchemaConfig: ServiceSchemaConfig = {
   path: "/services/sports",
-  name: "Premium Sports Channels UK — IPTV Sports Package",
+  name: "Premium Sports Channels UK: IPTV Sports Package",
   serviceType: "IPTV Sports Streaming",
-  description: "TV Packages provides access to all major UK sports channels via IPTV, including Sky Sports (all channels), TNT Sports 1–4, Premier League, Champions League, Formula 1, cricket, boxing, rugby and golf — streamed in HD and 4K on Firestick, Smart TV and Android devices over UK broadband.",
+  description: "TV Packages provides access to all major UK sports channels via IPTV, including Sky Sports (all channels), TNT Sports 1 to 4, Premier League, Champions League, Formula 1, cricket, boxing, rugby and golf, all streamed in HD and 4K on Firestick, Smart TV and Android devices over UK broadband.",
   crumb: "Premium Sports Channels UK",
 };
 
 const moviesSchemaConfig: ServiceSchemaConfig = {
   path: "/services/movies",
-  name: "Movies & TV Series — IPTV On-Demand Service UK",
+  name: "Movies & TV Series: IPTV On-Demand Service UK",
   serviceType: "IPTV Video On Demand Streaming",
   description: "TV Packages provides on-demand access to movies and TV series including Hollywood, Bollywood, Lollywood, Tollywood, Kollywood, Mollywood, Korean, Chinese and UK cinema, across 12 genre categories, with studio and app compatibility including Netflix, HBO, Disney+, Max, Prime Video, Apple TV, Paramount+, Warner Bros., STARZ, Showtime, MUBI, Tubi and Crunchyroll, streamed in HD and 4K on Firestick, Smart TV and Android devices.",
   crumb: "Movies & TV Series",
@@ -374,7 +374,7 @@ const netflixSchemaConfig: ServiceSchemaConfig = {
   path: "/netflix",
   name: "Netflix Included in IPTV Package",
   serviceType: "IPTV Streaming Service with Netflix",
-  description: "Netflix is included in every TV Packages IPTV subscription. We install Netflix directly onto your Fire TV Stick or Smart TV — covering Bollywood, Hollywood, Korean cinema, Lollywood, Nollywood and more — with WhatsApp-guided setup.",
+  description: "Netflix is included in every TV Packages IPTV subscription. We install Netflix directly onto your Fire TV Stick or Smart TV, covering Bollywood, Hollywood, Korean cinema, Lollywood, Nollywood and more, with setup help on WhatsApp.",
   crumb: "Netflix",
   offer: {
     priceCurrency: "GBP",
@@ -386,7 +386,7 @@ const netflixSchemaConfig: ServiceSchemaConfig = {
 
 const adultsSchemaConfig: ServiceSchemaConfig = {
   path: "/adults",
-  name: "18+ Adult Channels — IPTV UK",
+  name: "18+ Adult Channels: IPTV UK",
   serviceType: "IPTV Adult Content Subscription",
   description: "TV Packages includes a dedicated 18+ adults section within its UK IPTV subscription. PIN-protected and enabled only for verified adult subscribers. Available on Fire TV Stick, Smart TV, Android box and MAG devices with no additional hardware required.",
   crumb: "18+ Adults",
