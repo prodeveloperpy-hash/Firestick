@@ -26,6 +26,14 @@ export default {
       url.pathname = bare || "/";
       return Response.redirect(url.toString(), 301);
     }
-    return env.ASSETS.fetch(request);
+    const response = await env.ASSETS.fetch(request);
+    if (!response.headers.get("content-type")?.includes("text/html")) return response;
+
+    // Every page is its own canonical: rewrite the static homepage canonical per request.
+    const self = `https://${CANONICAL_HOST}${url.pathname}`;
+    return new HTMLRewriter()
+      .on('link[rel="canonical"]', { element: (el) => el.setAttribute("href", self) })
+      .on('meta[property="og:url"]', { element: (el) => el.setAttribute("content", self) })
+      .transform(response);
   },
 };
