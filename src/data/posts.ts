@@ -1,5 +1,6 @@
 import { expatGuide } from "./expatGuide";
 import { freeviewGuide } from "./freeviewGuide";
+import { licensedProviderGuide } from "./licensedProviderGuide";
 import { m3uPlaylistGuide } from "./m3uPlaylistGuide";
 import { noContractGuide } from "./noContractGuide";
 import { multiDeviceGuide } from "./multiDeviceGuide";
@@ -58,6 +59,7 @@ export const blogCategories = [
 ];
 
 export const posts: Post[] = [
+  licensedProviderGuide,
   noContractGuide,
   m3uPlaylistGuide,
   freeviewGuide,
