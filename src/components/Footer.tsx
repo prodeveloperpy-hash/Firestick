@@ -1,6 +1,6 @@
 import { Link } from "../router";
 import { useSettings } from "../settings";
-import { adultService, netflixService, services } from "../data/home";
+import { netflixService, services } from "../data/home";
 import { BrandMark, Icon, IPTVLogo, WHATSAPP_URL, WhatsAppIcon } from "./ui";
 
 export function Footer() {
@@ -41,7 +41,6 @@ export function Footer() {
             <Link key={service.slug} href={`/services/${service.slug}`}>{t(service.title)}</Link>
           ))}
           <Link href="/netflix">{t(netflixService.title)}</Link>
-          <Link href="/adults">{t(adultService.title)}</Link>
         </div>
         <div>
           <h4>{t("Get in touch")}</h4>

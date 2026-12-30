@@ -2,7 +2,7 @@ import { IptvFaqSection } from "../../components/HomeSections";
 import { CtaSection } from "../../components/PageParts";
 import { ServiceBrandTile } from "../../components/ServiceBrandTile";
 import { Icon, WHATSAPP_URL } from "../../components/ui";
-import { adultService, netflixService, services } from "../../data/home";
+import { netflixService, services } from "../../data/home";
 import { Link, usePageMeta } from "../../router";
 import { useSettings } from "../../settings";
 
@@ -25,7 +25,6 @@ type GuideGroup = { title: string; intro?: string | string[]; subtitle?: string;
 const serviceLinks = [
   ...services.map((service) => ({ label: service.title, href: `/services/${service.slug}`, icon: service.icon })),
   { label: netflixService.title, href: "/netflix", icon: netflixService.icon },
-  { label: adultService.title, href: "/adults", icon: adultService.icon },
 ];
 
 /** Turns each anchor phrase found in `text` into an internal link; everything else stays plain text. */

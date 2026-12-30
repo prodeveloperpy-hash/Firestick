@@ -129,7 +129,6 @@ const SERVICE_LIST: { name: string; path: string; description: string }[] = [
   { name: "Movies & TV Series", path: "/services/movies", description: "Thousands of on-demand movies and TV series in HD and 4K, covering Hollywood, Bollywood, world cinema and 12 genre categories." },
   { name: "Entertainment Apps", path: "/services/apps", description: "Netflix, Disney+, Amazon Prime Video, HBO and more through a single IPTV subscription, on Firestick, Smart TV, phone or tablet." },
   { name: "Netflix", path: "/netflix", description: "Netflix is included in your IPTV package. We install it on your Fire TV Stick or Smart TV through WhatsApp-guided setup." },
-  { name: "18+ Adult Channels", path: "/adults", description: "A separate, PIN-protected 18+ section within your IPTV subscription, enabled only for verified adult subscribers during WhatsApp setup." },
 ];
 
 const servicesGraph = {
@@ -344,7 +343,7 @@ export function useServicesSchema() {
   }, []);
 }
 
-type ServiceSchemaConfig = { path: string; name: string; serviceType: string; description: string; crumb: string; offer?: Record<string, unknown>; audience?: string };
+type ServiceSchemaConfig = { path: string; name: string; serviceType: string; description: string; crumb: string; offer?: Record<string, unknown> };
 
 const liveTvSchemaConfig: ServiceSchemaConfig = {
   path: "/services/live-tv",
@@ -384,22 +383,6 @@ const netflixSchemaConfig: ServiceSchemaConfig = {
   },
 };
 
-const adultsSchemaConfig: ServiceSchemaConfig = {
-  path: "/adults",
-  name: "18+ Adult Channels — IPTV UK",
-  serviceType: "IPTV Adult Content Subscription",
-  description: "TV Packages includes a dedicated 18+ adults section within its UK IPTV subscription. PIN-protected and enabled only for verified adult subscribers. Available on Fire TV Stick, Smart TV, Android box and MAG devices with no additional hardware required.",
-  crumb: "18+ Adults",
-  audience: "Adults aged 18 and over",
-  offer: {
-    priceCurrency: "GBP",
-    price: "20.00",
-    description: "Monthly IPTV subscription including 18+ adults section, live channels, movies and entertainment apps",
-    availability: "https://schema.org/InStock",
-    eligibleRegion: { "@type": "Country", name: "GB" },
-  },
-};
-
 /**
  * Adds a service page’s JSON-LD (Service + FAQPage + BreadcrumbList) to <head> and removes it on leave.
  * The FAQPage is built from the same list rendered on the page so markup always matches visible content.
@@ -422,7 +405,6 @@ function useServicePageSchema(config: ServiceSchemaConfig, faqs: [string, string
       },
       areaServed: "GB",
       url,
-      ...(config.audience && { audience: { "@type": "Audience", audienceType: config.audience } }),
       ...(config.offer && { offers: { "@type": "Offer", ...config.offer } }),
     };
     const faqPage = {
@@ -464,10 +446,6 @@ export function useMoviesSchema(faqs: [string, string][]) {
 
 export function useNetflixSchema(faqs: [string, string][]) {
   useServicePageSchema(netflixSchemaConfig, faqs);
-}
-
-export function useAdultsSchema(faqs: [string, string][]) {
-  useServicePageSchema(adultsSchemaConfig, faqs);
 }
 
 /** Adds homepage-only JSON-LD to <head> and removes it when leaving the page. */

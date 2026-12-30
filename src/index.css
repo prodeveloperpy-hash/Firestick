@@ -4292,7 +4292,6 @@ html[data-theme="light"] .channel-logo-card { filter: invert(1) hue-rotate(180de
 .service-brand-ufc { color: #ff4242; font-style: italic; }
 .service-brand-tnt, .service-brand-sports { color: #cdb6ff; }
 .service-brand-live { color: #83e8cb; }
-.service-brand-adults { color: #ffca83; }
 .service-slide-copy > h3, .service-slide-copy > p { max-width: 55%; }
 .service-slide li { display: inline-flex; align-items: center; gap: 7px; }
 .service-slide li svg { color: #8aebaa; flex-shrink: 0; }
@@ -4385,7 +4384,6 @@ html[data-theme="light"] .channel-logo-card { filter: invert(1) hue-rotate(180de
 .service-full .service-brand-tnt, .service-full .service-brand-sports { color: #5b2d90; }
 .service-full .service-brand-ufc { color: #d20a0a; }
 .service-full .service-brand-live { color: #0f766e; }
-.service-full .service-brand-adults { color: #9a3412; }
 .service-full .service-channel-logo { display: block; width: 78%; height: 86px; max-width: none; object-fit: contain; }
 .service-full .channel-caption { margin-top: 12px; font-size: 15px; font-weight: 800; letter-spacing: -0.02em; color: #152038; }
 .service-full .service-brand-prime > .service-channel-logo { width: 92%; height: 96px; }
@@ -4439,7 +4437,6 @@ html[data-theme="light"] .service-full-tiles img { filter: none; }
 .service-carousel .service-brand-ufc { color: #ca1526; }
 .service-carousel .service-brand-tnt, .service-carousel .service-brand-sports { color: #602ca0; }
 .service-carousel .service-brand-live { color: #116b60; }
-.service-carousel .service-brand-adults { color: #8b4513; }
 .service-carousel-controls { z-index: 4; }
 @media (max-width: 900px) {
   .service-category-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -4608,7 +4605,7 @@ html[data-theme="light"] .netflix-browse img { filter: none; }
 }
 
 .iptv-faq .section-heading { margin-bottom: 28px; }
-#services-faq .faq-layout-full, #devices-faq .faq-layout-full, #packages-faq .faq-layout-full,#live-tv-faq .faq-layout-full, #sports-faq .faq-layout-full, #movies-faq .faq-layout-full, #apps-faq .faq-layout-full, #netflix-faq .faq-layout-full, #adults-faq .faq-layout-full { justify-content: center; }
+#services-faq .faq-layout-full, #devices-faq .faq-layout-full, #packages-faq .faq-layout-full,#live-tv-faq .faq-layout-full, #sports-faq .faq-layout-full, #movies-faq .faq-layout-full, #apps-faq .faq-layout-full, #netflix-faq .faq-layout-full { justify-content: center; }
 .faq-answer > div {
   overflow: hidden;
   padding-left: 43px;

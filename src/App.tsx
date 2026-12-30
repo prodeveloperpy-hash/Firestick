@@ -7,7 +7,6 @@ import { blogCategories } from "./data/posts";
 import { NotFoundPage } from "./pages/NotFound";
 import { HomePage } from "./pages/Home";
 import { ContactPage, DevicesPage, FaqsPage, HowItWorksPage, PackagesPage, PrivacyPage, TermsPage } from "./pages/SitePages";
-import { AdultsPage } from "./pages/services/AdultsPage";
 import { AppsPage } from "./pages/services/AppsPage";
 import { LiveTvPage } from "./pages/services/LiveTvPage";
 import { MoviesPage } from "./pages/services/MoviesPage";
@@ -21,7 +20,7 @@ import { PageHero, CtaSection } from "./components/PageParts";
 import { useScrollReveal } from "./components/useScrollReveal";
 import { useDifferencePath } from "./components/useDifferencePath";
 import { useSettings } from "./settings";
-import { adultService, netflixService, services } from "./data/home";
+import { netflixService, services } from "./data/home";
 
 const HASH_TO_PATH: Record<string, string> = {
   "our-services": "/services",
@@ -37,7 +36,6 @@ const HASH_TO_PATH: Record<string, string> = {
   contact: "/contact",
   "how-it-works": "/how-it-works",
   netflix: "/netflix",
-  adults: "/adults",
 };
 
 export default function App() {
@@ -68,7 +66,6 @@ export default function App() {
   else if (path === "/contact") page = <ContactPage />;
   else if (path === "/how-it-works") page = <HowItWorksPage />;
   else if (path === "/netflix") page = <NetflixPage />;
-  else if (path === "/adults") page = <AdultsPage />;
   else if (path === "/privacy") page = <PrivacyPage />;
   else if (path === "/terms") page = <TermsPage />;
   else if (path === "/blog") page = <BlogPage />;
@@ -107,7 +104,6 @@ function ServicesPage() {
       <section className="services services-page-carousel" id="our-services" aria-label={t("Our Services")}>
         <ServiceCarousel items={services} />
         <ServiceSpotlight service={netflixService} id="netflix" href="/netflix" linkLabel="Learn About Netflix" kicker="Movies & series" logo="/logos/netflix.svg" />
-        <ServiceSpotlight service={adultService} id="adults" href="/adults" linkLabel="Learn About 18+ Adults" kicker="18+ only" />
       </section>
       <IptvFaqSection faqs={SERVICES_FAQS} heading="Frequently Asked Questions: UK IPTV Service" id="services-faq" />
       <CtaSection />

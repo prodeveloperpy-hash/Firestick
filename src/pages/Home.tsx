@@ -9,7 +9,7 @@ import { RetainedSection, HeroNotes, BrandStrip } from "../components/RetainedSe
 import { HowItWorksSection, IptvFaqSection, IPTV_FAQS } from "../components/HomeSections";
 import { LinkChip } from "../components/InternalLinks";
 import { useHomeSchema } from "../components/HomeSchema";
-import { adultService, netflixService, services, why, highlightFeatures } from "../data/home";
+import { netflixService, services, why, highlightFeatures } from "../data/home";
 import heroStick from "../assets/hero-stick.png";
 import heroStickLight from "../assets/hero-stick-light.png";
 import hlPortable from "../assets/highlights/portable.jpg";
@@ -43,7 +43,7 @@ export function HomePage() {
     <section className="trust-strip" aria-label={t("Why customers choose us")}><div className="container trust-strip-inner">{[["message", "WhatsApp-first support"], ["devices", "Works on 7+ device types"], ["clock", "Guided setup in minutes"], ["globe", "UK & worldwide entertainment"]].map(([icon, label]) => <div key={label}><Icon name={icon} size={20} /><span>{t(label)}</span></div>)}</div></section>
     <BrandStrip />
 
-    <section className="section services" id="our-services"><div className="container"><div className="section-heading centered"><div className="eyebrow">{t("What we offer")}</div><h2>{t("What Does a UK IPTV Services Actually Include?")}</h2><p>{t("TV Packages gives you access to 10,000+ live channels, full HD and 4K streaming, premium sports, movies, TV series, and UK-based setup support - all over your existing broadband connection, with no dish, no engineer visit, and no long-term contract.")}</p></div></div><ServiceCarousel items={services} /><ServiceSpotlight service={netflixService} id="netflix" href="/netflix" linkLabel="Learn About Netflix" kicker="Movies & series" logo="/logos/netflix.svg" /><ServiceSpotlight service={adultService} id="adults" href="/adults" linkLabel="Learn About 18+ Adults" kicker="18+ only" /></section>
+    <section className="section services" id="our-services"><div className="container"><div className="section-heading centered"><div className="eyebrow">{t("What we offer")}</div><h2>{t("What Does a UK IPTV Services Actually Include?")}</h2><p>{t("TV Packages gives you access to 10,000+ live channels, full HD and 4K streaming, premium sports, movies, TV series, and UK-based setup support - all over your existing broadband connection, with no dish, no engineer visit, and no long-term contract.")}</p></div></div><ServiceCarousel items={services} /><ServiceSpotlight service={netflixService} id="netflix" href="/netflix" linkLabel="Learn About Netflix" kicker="Movies & series" logo="/logos/netflix.svg" /></section>
 
     <RetainedSection kind="discovery" />
     <RetainedSection kind="apps" />

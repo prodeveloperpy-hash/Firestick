@@ -5,12 +5,11 @@ import { BrandMark, Icon, WhatsAppButton } from "./ui";
 import { LanguageDropdown } from "./LanguageDropdown";
 import { ThemeToggle } from "./ThemeToggle";
 import { blogCategories } from "../data/posts";
-import { adultService, netflixService, services } from "../data/home";
+import { netflixService, services } from "../data/home";
 
 const serviceMenu = [
   ...services.map((service) => ({ label: service.title, href: `/services/${service.slug}`, icon: service.icon })),
   { label: netflixService.title, href: "/netflix", icon: netflixService.icon },
-  { label: adultService.title, href: "/adults", icon: adultService.icon },
 ];
 
 const navItems = [
@@ -42,7 +41,7 @@ export function Header() {
   }, []);
 
   const close = () => setMenuOpen(false);
-  const servicesActive = path.startsWith("/services") || path === "/netflix" || path === "/adults";
+  const servicesActive = path.startsWith("/services") || path === "/netflix";
 
   const navLink = ([label, href]: string[]) => {
     const active = href === "/" ? path === "/" : href === "/blog" ? path.startsWith("/blog") : path === href;

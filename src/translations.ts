@@ -223,19 +223,6 @@ const entries: Record<string, [string, string, string, string]> = {
   "Movies & series": ["Películas y series", "Films et séries", "Filme & Serien", "أفلام ومسلسلات"],
   Originals: ["Originales", "Originales", "Originals", "أعمال أصلية"],
   "On your Fire Stick": ["En tu Fire Stick", "Sur votre Fire Stick", "Auf Ihrem Fire Stick", "على Fire Stick"],
-  "18+ Adults": ["18+ Adultos", "18+ Adultes", "18+ Erwachsene", "18+ للبالغين"],
-  "A separate adults section for viewers 18 and over, on supported packages and devices.": [
-    "Una sección aparte para mayores de 18 años, en paquetes y dispositivos compatibles.",
-    "Une section adulte séparée pour les 18 ans et plus, selon les forfaits et appareils pris en charge.",
-    "Ein eigener Bereich für Zuschauer ab 18 Jahren, auf unterstützten Paketen und Geräten.",
-    "قسم منفصل للبالغين من 18 عامًا فأكثر، على الباقات والأجهزة المدعومة.",
-  ],
-  "18+ only": ["Solo 18+", "18+ seulement", "Nur 18+", "18+ فقط"],
-  "Adult channels": ["Canales para adultos", "Chaînes adultes", "Erwachsenenkanäle", "قنوات للبالغين"],
-  "Late night": ["Noche", "Nuit", "Spätabend", "وقت متأخر"],
-  "18+ Channels": ["Canales 18+", "Chaînes 18+", "18+-Kanäle", "قنوات 18+"],
-  "Adult movies": ["Películas para adultos", "Films adultes", "Erwachsenenfilme", "أفلام للبالغين"],
-  "On your device": ["En tu dispositivo", "Sur votre appareil", "Auf Ihrem Gerät", "على جهازك"],
   "Ask about this service": ["Pregunta por este servicio", "Renseignez-vous sur ce service", "Zu diesem Service fragen", "اسأل عن هذه الخدمة"],
 
   // Devices

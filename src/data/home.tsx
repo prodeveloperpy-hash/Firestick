@@ -7,11 +7,7 @@ import svcLive from "../assets/services/live-tv.jpg";
 import svcSports from "../assets/services/sports.jpg";
 import svcMovies from "../assets/services/movies-series.jpg";
 import svcApps from "../assets/services/apps.jpg";
-import svcAdults from "../assets/services/adults.jpg";
 import svcNetflix from "../assets/services/netflix.jpg";
-import adultOne from "../assets/services/adult-1.jpg";
-import adultTwo from "../assets/services/adult-2.jpg";
-import adultThree from "../assets/services/adult-3.jpg";
 
 export const steps = [
   {
@@ -140,19 +136,6 @@ export const netflixService = {
   showcase: [["film", "Movies", "apps"], ["play", "Series", "apps"], ["layers", "Originals", "apps"], ["tv", "On your Fire Stick", "apps"]],
 };
 
-export const adultService = {
-  icon: "moon",
-  number: "18+",
-  image: svcAdults,
-  imageAlt: "Adult couple in evening clothes sharing a candlelit dinner",
-  title: "18+ Adults",
-  heading: "18+ Adult Channels on IPTV",
-  pageText: "TV Packages includes a dedicated 18+ section within your IPTV subscription. The adult section is PIN-protected and enabled only for verified adult subscribers. It includes adult channels, late-night programming and adult movies — all accessible from your existing Fire TV Stick, Smart TV or Android box, with no additional hardware required. Setup and activation are handled via WhatsApp.",
-  text: "TV Packages includes a separate 18+ adults section available on supported packages and compatible devices. This includes adult channels, late-night programming and adult movies, all accessible from your existing device with no additional hardware required. The 18+ section is PIN-protected and enabled only for verified adult subscribers. Available on Fire Stick, Smart TV, Android box and MAG devices.",
-  tags: ["18+ only", "Adult channels", "Late night"],
-  showcase: [["moon", "18+ Channels", "adults", adultOne], ["film", "Adult movies", "adults", adultTwo], ["play", "Late night", "adults", adultThree], ["tv", "On your device", "adults", svcAdults]],
-};
-
 export const devices = [
   ["tv", "Amazon Fire TV Stick"],
   ["tv", "Smart TVs"],
@@ -198,7 +181,6 @@ export const plans = [
       "All TV channels",
       "All sports channels",
       "Netflix",
-      "All adults (18+)",
       "Disney+ and Amazon Prime Video included",
       "WhatsApp-guided setup on your device",
     ],
@@ -214,7 +196,6 @@ export const plans = [
       "All TV channels",
       "All sports channels",
       "Netflix",
-      "All adults (18+)",
       "Disney+ and Amazon Prime Video included",
       "WhatsApp-guided setup on your device",
     ],
@@ -230,7 +211,6 @@ export const plans = [
       "All TV channels",
       "All sports channels",
       "Netflix",
-      "All adults (18+)",
       "Disney+ and Amazon Prime Video included",
       "WhatsApp-guided setup on your device",
     ],
@@ -246,7 +226,6 @@ export const plans = [
       "All TV channels",
       "All sports channels",
       "Netflix",
-      "All adults (18+)",
       "Disney+ and Amazon Prime Video included",
       "WhatsApp-guided setup on your device",
     ],
