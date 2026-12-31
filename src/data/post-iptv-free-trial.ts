@@ -84,7 +84,7 @@ export const freeTrialPost: Post = {
       type: "callout",
       variant: "answer",
       title: "Quick Answer",
-      text: "To get an IPTV free trial on a Firestick in the UK, request a trial from a provider (usually via WhatsApp, email or a website form), install an IPTV player app such as IPTV Smarters Pro or TiviMate using the Downloader app, and enter the credentials you receive. During your 24-hour trial, test live channels, sports streams, EPG accuracy, VOD, and performance during peak hours. Never hand over payment card details for a genuinely free trial.",
+      text: "To get an IPTV free trial on a Firestick in the UK, request a trial from a provider (usually via WhatsApp, email or a website form), install an IPTV player app such as IPTV Smarters Pro or TiviMate using the Downloader app, and enter the credentials you receive. During your 24-hour trial, test live channels, sports streams, EPG accuracy, VOD, and performance during peak hours. Never hand over payment card details for a free trial.",
     },
     {
       type: "p",
@@ -424,7 +424,7 @@ export const freeTrialPost: Post = {
     { type: "h2", text: "Final Thoughts" },
     {
       type: "p",
-      text: "A 24-hour IPTV free trial on a Firestick is genuinely enough time to make an informed decision, if you use it properly. The testing checklist in this guide covers everything that matters: live stream quality, sports performance during peak hours, EPG accuracy, VOD availability, app stability, and support responsiveness.",
+      text: "A 24-hour IPTV free trial on a Firestick is enough time to make an informed decision, if you use it properly. The testing checklist in this guide covers everything that matters: live stream quality, sports performance during peak hours, EPG accuracy, VOD availability, app stability, and support responsiveness.",
     },
     {
       type: "p",

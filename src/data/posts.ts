@@ -1,5 +1,9 @@
 import { expatGuide } from "./expatGuide";
 import { freeviewGuide } from "./freeviewGuide";
+import { licensedProviderGuide } from "./licensedProviderGuide";
+import { loadedFireStickGuide } from "./loadedFireStickGuide";
+import { m3uPlaylistGuide } from "./m3uPlaylistGuide";
+import { noContractGuide } from "./noContractGuide";
 import { multiDeviceGuide } from "./multiDeviceGuide";
 import { skyGuide } from "./skyGuide";
 import { fireStickVsAndroidBoxPost } from "./post-fire-stick-vs-android-box";
@@ -56,6 +60,10 @@ export const blogCategories = [
 ];
 
 export const posts: Post[] = [
+  loadedFireStickGuide,
+  licensedProviderGuide,
+  noContractGuide,
+  m3uPlaylistGuide,
   freeviewGuide,
   multiDeviceGuide,
   expatGuide,

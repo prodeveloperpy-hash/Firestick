@@ -9,7 +9,7 @@ const photo = (label: string, file: string): [string, string, string, string] =>
 const groups = [
   {
     title: "Which Cinema Libraries Can You Stream with TVPackages.uk?",
-    intro: "Your subscription covers every major world cinema tradition — not just Hollywood. Whether your household watches Bollywood blockbusters, Punjabi Pollywood hits, South Indian Tollywood action, or UK independents, everything is included under a single plan.",
+    intro: "Your subscription covers every major world cinema tradition, not just Hollywood. Whether your household watches Bollywood blockbusters, Punjabi Pollywood hits, South Indian Tollywood action, or UK independents, everything is included under a single plan.",
     posters: true,
     items: [
       photo("Hollywood", "hollywood.jpg"),
@@ -47,7 +47,7 @@ const groups = [
   },
   {
     title: "Which Studios and Streaming Apps Are Available?",
-    intro: "Your TVPackages.uk subscription is compatible with the world’s leading studios and streaming platforms. Our UK-based team configures each app on your device as part of your setup — so you get everything accessible from one screen, without the technical hassle.",
+    intro: "Your TVPackages.uk subscription is compatible with the world’s leading studios and streaming platforms. Our UK-based team configures each app on your device as part of your setup, so you can reach everything from one screen without doing the technical work yourself.",
     outro: "Not sure your device is supported? You can check device compatibility in seconds.",
     items: [
       ["film", "Netflix", "netflix"],
@@ -76,11 +76,11 @@ const internalLinks: Record<string, string> = {
 const moviesFaqs: [string, string][] = [
   [
     "Can I watch Bollywood, Tollywood and South Indian films on TVPackages.uk?",
-    "Yes. The movies and TV series service includes cinema from across India — Bollywood (Hindi), Tollywood (Telugu), Kollywood (Tamil), Mollywood (Malayalam), Lollywood (Pakistani/Urdu) and Punjabi Pollywood content. All are available on demand as part of your standard subscription.",
+    "Yes. The movies and TV series service includes cinema from across India: Bollywood (Hindi), Tollywood (Telugu), Kollywood (Tamil), Mollywood (Malayalam), Lollywood (Pakistani/Urdu) and Punjabi Pollywood content. All are available on demand as part of your standard subscription.",
   ],
   [
     "Does TVPackages.uk include Netflix and Disney+ in the subscription?",
-    "Netflix, Disney+ and Amazon Prime Video are configured and set up by our UK-based team on your device — but they require your own active subscription to access. Apps like HBO, Max, Paramount+, STARZ, Showtime, MUBI and Tubi are included and do not require a separate subscription.",
+    "Netflix, Disney+ and Amazon Prime Video are configured and set up by our UK-based team on your device, but they require your own active subscription to access. Apps like HBO, Max, Paramount+, STARZ, Showtime, MUBI and Tubi are included and do not require a separate subscription.",
   ],
   [
     "Can I watch Korean dramas and Chinese films on TVPackages.uk?",
@@ -92,11 +92,11 @@ const moviesFaqs: [string, string][] = [
   ],
   [
     "Is there a free trial for the movies and TV series service?",
-    "Yes — a 24-hour free trial is available via WhatsApp. Contact our UK-based team and you’ll be watching on demand within the hour. No payment details are required. Plans start from £20/month after the trial.",
+    "Yes, a 24-hour free trial is available via WhatsApp. Contact our UK-based team and you’ll be watching on demand within the hour. No payment details are required. Plans start from £20/month after the trial.",
   ],
 ];
 
 export function MoviesPage() {
   useMoviesSchema(moviesFaqs);
-  return <ServiceFullPage service={service} href="/services/movies" kicker={service.tags[0]} groups={groups} links={internalLinks} meta={{ title: "Movies & TV Series — Stream World Cinema via IPTV", description: "Stream Hollywood, Bollywood, Korean cinema & 12 genres on demand via IPTV. Netflix, HBO, Disney+ & more configured on your device. No contract. Free 24hr trial.", og: { title: "Every Cinema. Every Genre. All On Demand — TVPackages.uk", description: "Hollywood, Bollywood, Korean, South Indian cinema + Netflix, HBO, Disney+ & more — configured on your device by our UK-based team. Free 24-hour trial." } }} faqs={{ heading: "Movies & TV Series IPTV — Frequently Asked Questions", id: "movies-faq", items: moviesFaqs }} />;
+  return <ServiceFullPage service={service} href="/services/movies" kicker={service.tags[0]} groups={groups} links={internalLinks} meta={{ title: "Movies & TV Series: Stream World Cinema via IPTV", description: "Stream Hollywood, Bollywood, Korean cinema & 12 genres on demand via IPTV. Netflix, HBO, Disney+ & more configured on your device. No contract. Free 24hr trial.", og: { title: "Every Cinema. Every Genre. All On Demand | TVPackages.uk", description: "Hollywood, Bollywood, Korean, South Indian cinema + Netflix, HBO, Disney+ & more, configured on your device by our UK-based team. Free 24-hour trial." } }} faqs={{ heading: "Movies & TV Series IPTV: Frequently Asked Questions", id: "movies-faq", items: moviesFaqs }} />;
 }

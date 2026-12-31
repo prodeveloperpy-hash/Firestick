@@ -134,7 +134,7 @@ export const fireStickVsAndroidBoxPost: Post = {
         "**Ethernet:** Most Android boxes have a built-in Ethernet port. The Fire Stick uses Wi-Fi only (a USB Ethernet adapter is available but adds cost and inconvenience).",
         "**App store:** Android boxes give you access to the full Google Play Store. The Fire Stick uses Amazon's App Store, but all major IPTV players (TiviMate, IPTV Smarters, IBO Player) are available via sideloading.",
         "**RAM and processing:** Mid-range to high-end Android boxes often include 4GB RAM vs the Fire Stick 4K Max's 2GB. For IPTV alone, 2GB is sufficient; heavy multitasking benefits from more.",
-        "**Setup complexity:** The Fire Stick is genuinely plug-and-play. Android boxes are straightforward too, but slightly more involved for beginners.",
+        "**Setup complexity:** The Fire Stick is plug-and-play. Android boxes are straightforward too, but slightly more involved for beginners.",
       ],
     },
 
@@ -194,7 +194,7 @@ export const fireStickVsAndroidBoxPost: Post = {
       type: "checklist",
       items: [
         "Affordable: regularly on offer at Amazon for under £40",
-        "Genuinely simple setup, even for less tech-confident households",
+        "Very simple setup, even for less tech-confident households",
         "Completely hidden behind your TV, with no extra box on the shelf",
         "Alexa voice remote makes searching channels quick and easy",
         "Receives regular software updates directly from Amazon",
@@ -257,7 +257,7 @@ export const fireStickVsAndroidBoxPost: Post = {
       type: "checklist",
       tone: "con",
       items: [
-        "Higher cost for a genuinely good model (expect to pay £60 to £100+)",
+        "Higher cost for a really good model (expect to pay £60 to £100+)",
         "Takes up physical space: another box on your TV unit",
         "Quality varies enormously between brands, and cheap models often underperform",
         "Some models receive infrequent software updates",
@@ -376,7 +376,7 @@ export const fireStickVsAndroidBoxPost: Post = {
     { type: "h2", text: "Final Thoughts" },
     {
       type: "p",
-      text: "The Fire Stick vs Android Box debate doesn't have a single right answer for every household, but for most UK viewers setting up IPTV for the first time, the Amazon Fire TV Stick 4K Max is the smart choice. It's affordable, genuinely easy to use, streams 4K without issue, and can be sideloaded with any IPTV app in a matter of minutes.",
+      text: "The Fire Stick vs Android Box debate doesn't have a single right answer for every household, but for most UK viewers setting up IPTV for the first time, the Amazon Fire TV Stick 4K Max is the smart choice. It's affordable, easy to use, streams 4K without issue, and can be sideloaded with any IPTV app in a matter of minutes.",
     },
     {
       type: "p",
